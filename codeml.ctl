@@ -1,0 +1,16 @@
+seqfile = tp53_analiz.phy
+cleandata = 1
+     treefile = tree.nwk
+      outfile = sonuclar.txt
+        noisy = 9
+      verbose = 0
+      runmode = 0
+      seqtype = 1
+    CodonFreq = 2
+        model = 0
+      NSsites = 0
+        icode = 0
+    fix_kappa = 0
+        kappa = 2
+    fix_omega = 0
+        omega = 0.4
